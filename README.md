@@ -1,225 +1,44 @@
-# 👋 Hey, I'm Chaitanya Sarkate
+## Chaitanya
 
-### 💻 Android Developer | DevOps Enthusiast
+Full-stack engineering, Android development, DevOps, and automation. Occasionally LeetCode & problem solving.
 
-> **"Turning complex problems into simple, elegant solutions through code."** 🚀
-> 
+### Connect:
 
-I'm a passionate developer who enjoys building **real-world applications**, experimenting with **AI-powered solutions**, and continuously improving my problem-solving skills through **DSA and software development**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaitanya-sarkate/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarkatechaitanya02@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chaitanyasarkate)
 
-I love learning new technologies, building projects from scratch, and turning ideas into working products.
+### Stack:
 
----
-
-## 🚀 What I'm Currently Doing
-
-- 💻 Learning and building with **Full Stack Web Development**
-- 📱 Developing **Android applications using Java & Firebase**
-- 🧠 Practicing **Data Structures & Algorithms / LeetCode**
-- ⚙️ Learning **DevOps, Docker, Jenkins, GitHub Actions & CI/CD**
-- 🛠️ Building projects that solve **real-world problems**
-- 🌱 Continuously exploring modern technologies and development practices
-
----
-
-## 🧑‍💻 About Me
-
-```
-👨‍💻 Developer
-🎓 Information Technology Student
-🌐 Full Stack Web Development
-📱 Android Development
-⚙️ DevOps & Automation
-🧠 DSA & Problem Solving
-🚀 Project Builder
-🌱 Lifelong Learner
-```
-
-I believe the best way to learn technology is to **build something with it**.
-
----
-
-# 🛠️ Tech Stack
-
-### 👨‍💻 Programming Languages
-
-Python
-
-Java
-
-JavaScript
-
-C++
-
-SQL
-
-### 🌐 Web Development
-
-HTML5
-
-CSS3
-
-JavaScript
-
-Flask
-
-Node.js
-
-### 📱 Android Development
-
-Android
-
-Java
-
-Firebase
-
-### ⚙️ DevOps & Tools
-
-Git
-
-GitHub
-
-Docker
-
-Jenkins
-
-Linux
-
-VS Code
-
-**Currently learning:**
-
-`Jenkins` • `CI/CD` • `Docker` • `Cloud Deployment` • `DevOps Practices`
-
-### 🔗 Automation & AI Tools
-
-n8n
-
-Exploring:
-
-`n8n` • `Airtable` • `AI Agents` • `Workflow Automation` • `LLM Applications`
-
----
-
-### 🎯 Goal
-
-# ⚙️ DevOps Journey
-
-I'm currently building my DevOps foundation.
-
-```
-Linux
-  ↓
-Git & GitHub
-  ↓
-Docker
-  ↓
-Jenkins
-  ↓
-CI/CD
-  ↓
-Cloud
-  ↓
-Infrastructure & Automation
-```
-
-Currently focusing on:
-
-`Docker` • `Jenkins` • `CI/CD` • `Git` • `Linux` • `Deployment`
-
----
-
-# 📈 My Developer Journey
-
-```
-🌱 Started with Programming
-        ↓
-🌐 Web Development
-        ↓
-📱 Android Development
-        ↓
-🧠 Data Structures & Algorithms
-        ↓
-⚙️ DevOps & Jenkins
-        ↓
-🚀 Building Production-Ready Projects
-```
-
----
-
-# 💡 What I Love Building
-
-```
-🌐 Full Stack Web Applications
-📱 Android Applications
-🤖 AI-powered Applications
-🏥 Real-world Problem Solving Systems
-🚀 Developer Tools
-```
-
----
-
-# 🤝 Let's Collaborate
-
-I'm interested in collaborating on:
-
-- 🌐 Open-source Web Projects
-- 📱 Android Applications
-- ⚙️ DevOps & Automation
-- 🚀 Hackathon Projects
-- 🌍 Projects solving real-world problems
-
-If you have an interesting idea, **let's build it together!**
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="mailto:sarkatechaitanya02@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/chaitanya-sarkate/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
+<!-- Languages -->
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
 </p>
 
----
+<!-- Mobile & Web -->
+<p>
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+</p>
 
-# 🐍 Contribution Snake
+<!-- DevOps & Infrastructure -->
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+</p>
 
-<div align="center">
+### Activity:
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chaitanyasarkate/Chaitanyasarkate/output/github-contribution-grid-snake-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chaitanyasarkate/Chaitanyasarkate/output/github-contribution-grid-snake.svg">
-<img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Chaitanyasarkate/Chaitanyasarkate/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chaitanyasarkate/Chaitanyasarkate/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chaitanyasarkate/Chaitanyasarkate/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Chaitanyasarkate/Chaitanyasarkate/output/github-contribution-grid-snake.svg">
 </picture>
-
-</div>
-
----
-
-# ✨ Developer Philosophy
-
-> **Learn → Build → Break → Debug → Improve → Repeat 🔁**
-> 
-
-I don't want to just learn technologies.
-
-I want to **understand them, build with them, and use them to solve meaningful problems.**
-
----
-
-<div align="center">
-
-### 💻 Building today. Learning tomorrow. Creating the future. 🚀
-
-**Thanks for visiting my profile!**
-
-⭐ If you find my projects interesting, consider giving them a star!
-
-</div>
